@@ -1,5 +1,5 @@
 Welcome to the Simplex-Solver wiki!
-!![Screenshot](http://imgur.com/u5PCLe1)
+![Screenshot](http://imgur.com/u5PCLe1)
 
 #Requirements
 tabulate: pip install tabulate
